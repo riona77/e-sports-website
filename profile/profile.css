@@ -1,0 +1,146 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* BACKGROUND IMAGE */
+:host::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://raw.githubusercontent.com/riona77/Futuristic-soldiers-in-cosmic-battle/refs/heads/main/hero-bg.jpg")
+    center / cover no-repeat;
+  z-index: -3;
+}
+
+/* DARK OVERLAY */
+:host::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 0, 25, 0.45);
+  z-index: -2;
+}
+
+.profile-page {
+  padding: 40px 60px 100px;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+}
+
+/* GLASS BASE */
+.glass-box {
+  background: rgba(120, 60, 160, 0.25);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 30px;
+  position: relative;
+}
+
+/* Neon border */
+.glass-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff, #ff4fd8);
+  opacity: 0.45;
+  pointer-events: none;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* PROFILE TOP */
+.profile-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff);
+  box-shadow: 0 0 30px rgba(255, 79, 216, 0.7);
+}
+
+.profile-top h2 {
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.tag {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+/* INFO GRID */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.info-item span {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.info-item p {
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+/* STATS */
+.stats-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 36px;
+  color: #ff4fd8;
+  font-weight: 900;
+}
+
+.stat-card p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* LOGOUT */
+.logout-box {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.logout-box button {
+  padding: 14px 48px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff4d6d, #ff4fd8);
+  color: white;
+  box-shadow: 0 0 25px rgba(255, 79, 216, 0.7);
+}
+
+.logout-box button:hover {
+  transform: scale(1.05);
+}

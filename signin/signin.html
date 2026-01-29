@@ -1,0 +1,62 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+
+    <h2>Sign In</h2>
+
+    <form #f="ngForm" (ngSubmit)="login(f)" novalidate>
+
+      <!-- EMAIL -->
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        required
+        #emailCtrl="ngModel"
+        placeholder="Email"
+      />
+      <small class="error" *ngIf="f.submitted && emailCtrl.invalid">
+        Valid email is required
+      </small>
+
+      <!-- PASSWORD -->
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        required
+        minlength="6"
+        #passwordCtrl="ngModel"
+        placeholder="Password"
+      />
+      <small class="error" *ngIf="f.submitted && passwordCtrl.invalid">
+        Password must be at least 6 characters
+      </small>
+
+      <button type="submit" [disabled]="f.invalid">
+        Login
+      </button>
+    </form>
+
+    <div class="divider">OR</div>
+
+    <div class="social-row">
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png" />
+      </div>
+
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" />
+      </div>
+
+      <div class="social-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" />
+      </div>
+    </div>
+
+    <p class="switch">
+      Don’t have an account?
+      <a routerLink="/signup">Create account</a>
+    </p>
+
+  </div>
+</div>

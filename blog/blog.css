@@ -1,0 +1,167 @@
+/* ===============================
+   BLOG PAGE BASE
+================================ */
+.blog-page {
+  position: relative;
+  min-height: calc(100vh - 90px);
+  padding: 40px 60px 100px;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+}
+
+/* BACKGROUND */
+.blog-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://raw.githubusercontent.com/riona77/Futuristic-soldiers-in-cosmic-battle/refs/heads/main/hero-bg.jpg")
+    center / cover no-repeat;
+  z-index: -3;
+}
+
+.blog-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 0, 25, 0.6);
+  z-index: -2;
+}
+
+/* ===============================
+   HERO
+================================ */
+.blog-hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.blog-hero h1 {
+  font-size: 52px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-shadow: 0 0 22px rgba(255, 79, 216, 0.8);
+}
+
+.blog-hero p {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ===============================
+   GLASS BASE
+================================ */
+.glass-box {
+  background: rgba(120, 60, 160, 0.25);
+  border-radius: 22px;
+  backdrop-filter: blur(16px);
+  padding: 30px;
+  position: relative;
+}
+
+/* NEON BORDER */
+.glass-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff, #4cc9f0);
+  opacity: 0.5;
+  pointer-events: none;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* ===============================
+   FEATURED NEWS
+================================ */
+.featured-news {
+  max-width: 900px;
+  margin: 0 auto 80px;
+}
+
+.featured-news h2 {
+  font-size: 28px;
+  margin: 12px 0;
+  color: #ff4fd8;
+}
+
+.meta {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 12px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.read-btn {
+  padding: 12px 28px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ===============================
+   TAGS
+================================ */
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.tag.hot { background: #ff4fd8; }
+.tag.update { background: #8f5bff; }
+.tag.collab { background: #4cc9f0; }
+.tag.win { background: #f72585; }
+.tag.event { background: #7209b7; }
+
+/* ===============================
+   NEWS GRID
+================================ */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 36px;
+}
+
+/* CARD */
+.news-card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.news-card p {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 14px;
+}
+
+.read-link {
+  color: #ff4fd8;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* HOVER */
+.news-card:hover {
+  transform: scale(1.06);
+  box-shadow:
+    0 0 28px rgba(255, 79, 216, 0.6),
+    0 0 60px rgba(143, 91, 255, 0.5);
+}

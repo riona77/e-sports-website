@@ -1,0 +1,62 @@
+<app-header></app-header>
+
+<div class="game-page">
+
+  <h1 class="page-title">ESPORTS ARENA</h1>
+
+  <!-- MOST PLAYED -->
+  <section class="game-section">
+    <h2>Most Played</h2>
+    <div class="game-row">
+      <div class="game-card" (click)="openGame('valorant')">Valorant</div>
+      <div class="game-card" (click)="openGame('cs2')">CS2</div>
+      <div class="game-card" (click)="openGame('fortnite')">Fortnite</div>
+      <div class="game-card" (click)="openGame('pubg')">PUBG</div>
+    </div>
+  </section>
+
+  <!-- AVAILABLE -->
+  <section class="game-section">
+    <h2>Available</h2>
+    <div class="game-row">
+      <div class="game-card" (click)="openGame('apex')">Apex Legends</div>
+      <div class="game-card" (click)="openGame('overwatch')">Overwatch</div>
+      <div class="game-card" (click)="openGame('rocket')">Rocket League</div>
+      <div class="game-card" (click)="openGame('dota2')">Dota 2</div>
+    </div>
+  </section>
+
+  <!-- RECOMMENDED -->
+  <section class="game-section">
+    <h2>Recommended</h2>
+    <div class="game-row">
+      <div class="game-card" (click)="openGame('finals')">The Finals</div>
+      <div class="game-card" (click)="openGame('warzone')">Warzone</div>
+      <div class="game-card" (click)="openGame('r6')">Rainbow Six</div>
+    </div>
+  </section>
+
+  <!-- NEW RELEASE -->
+  <section class="game-section">
+    <h2>New Release</h2>
+    <div class="game-row">
+      <div class="game-card" (click)="openGame('xdefiant')">XDefiant</div>
+      <div class="game-card" (click)="openGame('arcraiders')">Arc Raiders</div>
+      <div class="game-card" (click)="openGame('deltaforce')">Delta Force</div>
+    </div>
+  </section>
+
+  <!-- TOP FAV -->
+  <section class="game-section">
+    <h2>Top Favourites (Worldwide)</h2>
+    <div class="game-row wide">
+      <div class="game-card wide-card" (click)="openGame('valorant')">
+        Valorant Global
+      </div>
+      <div class="game-card wide-card" (click)="openGame('cs2')">
+        CS2 Global
+      </div>
+    </div>
+  </section>
+
+</div>

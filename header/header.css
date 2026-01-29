@@ -1,0 +1,227 @@
+/* ===============================
+   HEADER WRAPPER
+================================ */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(18, 6, 38, 0.75);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255, 79, 216, 0.25);
+  box-shadow:
+    0 0 25px rgba(255, 79, 216, 0.25),
+    inset 0 0 20px rgba(143, 91, 255, 0.15);
+}
+
+/* ===============================
+   INNER GRID LAYOUT
+================================ */
+.header-inner {
+  height: 90px;
+  padding: 0 60px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 40px;
+}
+
+/* ===============================
+   LOGO (LEFT)
+================================ */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 34px;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 0 0 12px rgba(255, 79, 216, 0.6);
+}
+
+/* ===============================
+   NAV CENTER BOX
+================================ */
+.nav-center {
+  display: flex;
+  justify-content: center;
+}
+
+nav {
+  padding: 14px 36px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 79, 216, 0.35);
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 0 25px rgba(143, 91, 255, 0.25),
+    inset 0 0 12px rgba(255, 79, 216, 0.2);
+}
+
+/* ===============================
+   NAV LINKS
+================================ */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-links li {
+  position: relative;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #ff4fd8;
+}
+
+.nav-links li.active {
+  color: #ff4fd8;
+}
+
+.nav-links li.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #ff4fd8, #8f5bff);
+  box-shadow: 0 0 12px #ff4fd8;
+  border-radius: 2px;
+}
+
+.nav-links li.logout {
+  color: #ff4d6d;
+}
+
+/* ===============================
+   SEARCH BOX (RIGHT)
+================================ */
+.search-box {
+  width: 240px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 79, 216, 0.35);
+
+  backdrop-filter: blur(14px);
+  box-shadow: 0 0 18px rgba(255, 79, 216, 0.25);
+}
+
+.search-box input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  height: 90px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+
+  background: rgba(10, 0, 25, 0.55);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* NAVBAR BORDER PULSE */
+.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(90deg, #ff4fd8, #8f5bff, #ff4fd8);
+  opacity: 0.6;
+  animation: softGlow 3.5s ease-in-out infinite;
+  pointer-events: none;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: #ff4fd8;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  opacity: 0.85;
+  transition: 0.3s;
+}
+
+.nav-links li.active {
+  color: #ff4fd8;
+}
+
+/* SEARCH BAR */
+.search-box {
+  width: 220px;
+  height: 42px;
+  padding: 0 16px;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+}
+
+.search-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}

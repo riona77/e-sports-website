@@ -1,0 +1,109 @@
+<app-header></app-header>
+
+<div class="team-page">
+  <h1>TEAM HQ</h1>
+
+  <!-- FRIENDS + CHAT + SQUADS GRID -->
+  <section class="team-layout">
+
+    <!-- FRIEND LIST -->
+    <aside class="friends-panel glass-box">
+      <div class="friends-header">
+        <h3>Friends</h3>
+        <button class="add-friend-btn" (click)="openModal()">+ add friends</button>
+
+      </div>
+
+      <div class="friend online">
+        <span class="avatar"></span>
+        <div class="info">
+          <strong>NovaX</strong>
+          <small>Online</small>
+        </div>
+      </div>
+
+      <div class="friend offline">
+        <span class="avatar"></span>
+        <div class="info">
+          <strong>Shadow77</strong>
+          <small>Offline</small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CHAT PANEL -->
+    <main class="chat-panel glass-box">
+      <h3>Chat</h3>
+
+      <div class="chat-placeholder">
+        Select a friend or squad to start chatting
+      </div>
+
+      <div class="chat-input">
+        <input type="text" placeholder="Type a message..." />
+        <button>Send</button>
+      </div>
+    </main>
+
+    <!-- SQUADS -->
+    <aside class="squads-panel glass-box">
+      <h3>My Squads</h3>
+
+      <div class="squad-card">
+        <h4>Night Reapers</h4>
+        <p>Members: 4 / 6</p>
+        <span class="rank gold">Gold</span>
+      </div>
+
+      <div class="squad-card">
+        <h4>Void Wolves</h4>
+        <p>Members: 5 / 5</p>
+        <span class="rank elite">Elite</span>
+      </div>
+
+      <button class="create-btn">+ Create Squad</button>
+    </aside>
+
+  </section>
+
+  <!-- BEST SQUADS -->
+  <section class="best-squads">
+    <h3>Best Squads</h3>
+
+    <div class="best-grid">
+      <div class="best-card">
+        <span class="place">#1</span>
+        <h4>Neon Legion</h4>
+        <small>Legend</small>
+      </div>
+
+      <div class="best-card">
+        <span class="place">#2</span>
+        <h4>Crimson Ops</h4>
+        <small>Platinum</small>
+      </div>
+    </div>
+  </section>
+<!-- ADD FRIEND MODAL -->
+<div class="modal-backdrop" *ngIf="showAddFriendModal" (click)="closeModal()"></div>
+
+<div class="add-friend-modal" *ngIf="showAddFriendModal">
+  <h3>Add Friend</h3>
+
+  <input
+    type="text"
+    placeholder="Search gamer name..."
+    [(ngModel)]="searchQuery"
+  />
+
+  <div class="search-results">
+    <div class="result-item" *ngFor="let user of filteredUsers">
+      <span>{{ user }}</span>
+      <button (click)="addFriend(user)">Add</button>
+    </div>
+  </div>
+
+  <button class="close-btn" (click)="closeModal()">Close</button>
+</div>
+
+</div>

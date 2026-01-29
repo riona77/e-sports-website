@@ -1,0 +1,86 @@
+<app-header></app-header>
+<div class="tournament-page">
+
+  <!-- PAGE TITLE -->
+  <section class="tournament-header">
+    <h1>TOURNAMENTS</h1>
+    <p>one arena , many legends.</p>
+  </section>
+
+  <!-- ================= ONGOING ================= -->
+<section class="section-block">
+  <h2>Ongoing</h2>
+
+  <div class="ongoing-list">
+
+    <div class="ongoing-card">
+      <div class="thumb"></div>
+
+      <div class="details">
+        <h3>Valorant Night Cup</h3>
+        <p>32 Teams • Semi Finals</p>
+      </div>
+
+      <button class="join-btn" (click)="joinTournament('valorant')">
+        Join
+      </button>
+    </div>
+
+    <div class="ongoing-card">
+      <div class="thumb"></div>
+
+      <div class="details">
+        <h3>CS2 Pro Arena</h3>
+        <p>16 Teams • Group Stage</p>
+      </div>
+
+      <button class="join-btn" (click)="joinTournament('cs2')">
+        Join
+      </button>
+    </div>
+
+    <div class="ongoing-card">
+      <div class="thumb"></div>
+
+      <div class="details">
+        <h3>LoL Clash Series</h3>
+        <p>24 Teams • Quarter Finals</p>
+      </div>
+
+      <button class="join-btn" (click)="joinTournament('lol')">
+        Join
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ================= UPCOMING ================= -->
+  <section class="section-block">
+    <h2>Upcoming</h2>
+
+    <div class="upcoming-grid">
+      <div class="upcoming-card">
+        <div class="thumb"></div>
+        <span class="timer">Starts in 2d 4h</span>
+      </div>
+
+      <div class="upcoming-card">
+        <div class="thumb"></div>
+        <span class="timer">Starts in 5d</span>
+      </div>
+
+      <div class="upcoming-card">
+        <div class="thumb"></div>
+        <span class="timer">Starts in 1w</span>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- FOOTER SPACE -->
+  <div class="page-footer"></div>
+
+</div>

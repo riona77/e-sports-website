@@ -1,0 +1,201 @@
+/* ===============================
+   TOURNAMENT PAGE BASE
+================================ */
+.tournament-page {
+  min-height: 100vh;
+  padding: 40px 60px 80px;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+.tournament-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://raw.githubusercontent.com/riona77/Futuristic-soldiers-in-cosmic-battle/refs/heads/main/hero-bg.jpg")
+    center / cover no-repeat;
+  z-index: -3;
+}
+
+.tournament-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 0, 25, 0.55);
+  z-index: -2;
+}
+
+/* ===============================
+   PAGE HEADER
+================================ */
+.tournament-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tournament-header h1 {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow:
+    0 0 18px rgba(255, 79, 216, 0.9),
+    0 0 40px rgba(143, 91, 255, 0.6);
+}
+
+.tournament-header p {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+  letter-spacing: 1px;
+}
+
+/* ===============================
+   SECTION BLOCK
+================================ */
+.section-block {
+  margin-bottom: 70px;
+}
+
+.section-block h2 {
+  margin-bottom: 22px;
+  color: #ff4fd8;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ===============================
+   ONGOING LIST
+================================ */
+.ongoing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ongoing-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 30px;
+
+  background: rgba(120, 60, 160, 0.25);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  position: relative;
+}
+
+/* Neon border */
+.ongoing-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 22px;
+  background: linear-gradient(
+    135deg,
+    #ff4fd8,
+    #8f5bff,
+    #ff4fd8
+  );
+  opacity: 0.5;
+  pointer-events: none;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* Thumbnail */
+.thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff);
+  box-shadow: 0 0 22px rgba(255, 79, 216, 0.6);
+}
+
+/* Details */
+.details h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.details p {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+/* Join button */
+.join-btn {
+  margin-left: auto;
+  padding: 12px 28px;
+  border-radius: 18px;
+  border: none;
+
+  background: linear-gradient(135deg, #ff4fd8, #8f5bff);
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.join-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(255, 79, 216, 0.8);
+}
+
+/* ===============================
+   UPCOMING
+================================ */
+.upcoming-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.upcoming-card {
+  height: 160px;
+  border-radius: 22px;
+  background: rgba(120, 60, 160, 0.22);
+  backdrop-filter: blur(14px);
+  position: relative;
+}
+
+.timer {
+  position: absolute;
+  bottom: 14px;
+  right: 16px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* ===============================
+   MOST PLAYED
+================================ */
+.played-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 24px;
+}
+
+.played-card {
+  height: 140px;
+  border-radius: 22px;
+  background: rgba(120, 60, 160, 0.25);
+  backdrop-filter: blur(14px);
+}
+
+/* FOOTER SPACE */
+.page-footer {
+  height: 60px;
+}
